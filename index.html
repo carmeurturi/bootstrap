@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gravity Falls: Super Halloween</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background: radial-gradient(#1a1a1a, #000);
+            color: #f5f5f5;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Creepster', cursive;
+            letter-spacing: 2px;
+        }
+
+        .navbar {
+            background: rgba(0, 0, 0, 0.4) !important;
+            backdrop-filter: blur(8px);
+        }
+
+        .navbar .nav-link {
+            color: #ffb347 !important;
+            font-weight: bold;
+        }
+
+        .navbar .nav-link:hover {
+            color: #ff7e00 !important;
+        }
+
+        .card-custom {
+            background: rgba(0, 0, 0, 0.35);
+            border: 1px solid #ffae00;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+            border: 2px solid #ffae00;
+        }
+
+        footer {
+            padding: 20px;
+            margin-top: 40px;
+            background: rgba(0, 0, 0, 0.4);
+            border-top: 1px solid #ffb347;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body id="top">
+
+
+    <div class="container py-4">
+
+        <h1 class="text-center mb-5">Super Halloween</h1>
+
+        <nav class="navbar navbar-expand-lg rounded mb-4 shadow">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto gap-3">
+                        <li class="nav-item"><a class="nav-link active" href="#resumen">Resumen</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#proceso">Proceso</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#juego">Juego</a></li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+        <div id="resumen" class="row align-items-center mb-5">
+            <div class="col-md-8 mb-3">
+                <div class="card-custom">
+                    <h2>Breve resumen introductorio</h2>
+                    <p>
+                        En Gravity Falls existe una tradición única: "Super Halloween", una versión veraniega
+                        de Halloween donde todos celebran usando calabazas de sandía. Dipper y Mabel se entusiasman con
+                        salir a pedir dulces, pero las cosas se complican cuando aparece el Monstruo del Super
+                        Halloween, una criatura que exige que los gemelos y sus amigos consigan una gran cantidad de
+                        caramelos antes de que el reloj llegue a la medianoche… o él los devorará.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <img src="img/MonstruoConSandia.jpg" alt="Imagen Gravity Falls">
+            </div>
+        </div>
+
+        <div id="proceso" class="row align-items-center mb-5">
+            <div class="col-md-6 mb-3">
+                <div class="card-custom">
+                    <h2>Proceso</h2>
+                    <p>
+                        El proyecto comenzó eligiendo un episodio especialmente intrigante de Gravity Falls. A partir de
+                        allí, se diseñó todo el recorrido narrativo: cada escena, decisión y transición. Para organizar
+                        la historia de forma clara, se creó un flow completo en Canva, donde cada pantalla tenía un
+                        número identificatorio. Esto permitió visualizar la estructura general y evitar confusiones
+                        durante la programación.
+
+                        Con el flujo listo, se pasó a p5.js, donde comenzó la construcción del sistema de navegación.
+                        Cada pantalla fue configurada para llevar a la siguiente mediante condiciones específicas:
+                        algunas escenas presentan un único botón para avanzar, mientras que otras incluyen opciones de
+                        decisión que cambian el rumbo de la aventura. Se programaron imágenes, sonidos y áreas
+                        interactivas para crear una experiencia fluida y coherente con el estilo del episodio original.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6 mb-3">
+                <img src="img/GrupoCelebrando.png" alt="Imagen Gravity Falls">
+            </div>
+        </div>
+
+        <div id="juego" class="row mb-5">
+            <div class="col-12">
+                <div class="card-custom text-center">
+                    <h2>Aventura Grafica</h2>
+                    <p>
+                        Aquí tendrás hacer tu propio camino a lo largo del episodio, tomando decisiones importantes que
+                        cambiaran e final, así queten cuidado con lo que elijas.
+                    </p>
+                    <button type="button" class="btn btn-warning fw-bold mt-3" data-bs-toggle="modal"
+                        data-bs-target="#exampleModal">
+                        Jugar
+                    </button>
+                </div>
+            </div>
+
+            <div class="modal fade" id="exampleModal" tabindex="-1">
+                <div class="modal-dialog modal-fullscreen">
+                    <div class="modal-content">
+                        <div class="modal-header bg-dark text-warning">
+                            <h1 class="modal-title">Aventura Grafica</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body bg-black">
+                            <iframe src="p5/index.html" frameborder="0" width="100%" height="100%"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <footer>
+            <p>Página hecha por Carmela Urturi y Christian Strack</p>
+        </footer>
+
+    </div>
+    <a href="#top" class="btn btn-warning btn-lg position-fixed" style="bottom: 20px; right: 20px; z-index: 999;">
+        ↑
+    </a>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
